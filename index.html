@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konekobyte: Empire Conquest</title>
+<meta name="description" content="Konekobyte makes Empire Conquest: Castle Wars, a quick strategy game for Android. Capture castles, outsmart rival rulers and build an empire.">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Lilita;src:url(lilita-one-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;src:url(nunito-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(nunito-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light;--ink:#2a1838;--cream:#fff4dc;--gold:#ffc42e;--red:#c9243a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#3a7a45;color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,nav b,.soon{font-family:Lilita,"Arial Black",sans-serif;font-weight:400;line-height:1.05;text-wrap:balance}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+.in{width:min(1180px,100% - 40px);margin:auto}
+.sky{position:relative;overflow:hidden;background:linear-gradient(#3b2d7c,#6d3c8c 45%,#a84a80 66%,#f09a68 88%,#ffd08a);color:#fff}
+.sky>svg{position:absolute;inset:auto 0 0;width:100%;height:46%}
+nav{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:14px 0}
+nav b{font-size:24px;margin-right:auto}
+nav a{display:inline-block;padding:10px 0;font-weight:700;text-underline-offset:4px}
+.hero{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:end;padding-top:clamp(12px,4vw,48px)}
+.say{align-self:center;padding-bottom:clamp(40px,9vw,120px)}
+h1{font-size:clamp(40px,6vw,68px);margin:0 0 14px;text-shadow:0 4px 0 #2a1838}
+.say p{font-size:19px;margin:0 0 22px;max-width:34em;text-shadow:0 1px 6px rgba(42,24,56,.55)}
+.soon{display:inline-block;background:var(--gold);color:var(--ink);font-size:22px;padding:14px 24px 13px;border-radius:14px;box-shadow:0 5px 0 #a8620c}
+.army{display:grid;grid-template-columns:1fr 2.5fr 1fr;align-items:end;padding-bottom:clamp(14px,3vw,34px)}
+.army img{width:100%}
+.army img:first-child{margin-right:-12%;position:relative}.army img:last-child{position:relative;transform:scaleX(-1)}
+section{padding:clamp(40px,6vw,76px) 0}
+h2{font-size:clamp(30px,4vw,44px);margin:0 0 10px}
+section p{max-width:62ch;margin:0 0 26px}
+.rulers{background:var(--cream)}
+.rulers ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px 14px;text-align:center}
+.rulers img{width:min(124px,100%);aspect-ratio:1;object-fit:cover;margin:0 auto 10px;border-radius:50%;background:var(--c);border:4px solid var(--ink)}
+.rulers b,.rulers span{display:block;line-height:1.3}.rulers span{font-size:15px}
+.lands{background:#2c2350;color:#fff}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+figure{margin:0}figure:first-child{grid-column:1/-1}
+figure img{width:100%;border-radius:14px;border:4px solid #120c26}
+figcaption{padding-top:10px;max-width:60ch}figcaption b{display:block;color:var(--gold);font-size:19px}
+.help{background:var(--red);color:#fff}
+.help .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.help p{margin:0}.help a{font-weight:700;text-underline-offset:4px;overflow-wrap:anywhere}
+footer{background:var(--ink);color:#fff;padding:22px 0;font-size:15px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.say{padding-bottom:18px}.army{width:min(430px,100%);margin:auto}
+.rulers ul{grid-template-columns:repeat(2,minmax(0,1fr))}.shots,.help .in{grid-template-columns:minmax(0,1fr)}nav b{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="sky">
+<svg viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 170 150 60l120 90L430 20l180 140L800 50l150 110 120-80 130 90v130H0Z" fill="#8a5a9e"/><path d="M0 210 180 130l170 80 190-100 220 110 200-90 240 80v80H0Z" fill="#6a478e"/><path d="M0 235Q300 165 620 225T1200 205v95H0Z" fill="#4f9a56"/><path d="M0 268Q380 215 760 258T1200 248v52H0Z" fill="#3a7a45"/></svg>
+<div class="in">
+<nav><b>Konekobyte</b><a href="#rulers">Rulers</a><a href="#lands">Lands</a><a href="#help">Help and privacy</a></nav>
+<div class="hero">
+<div class="say"><h1>Empire Conquest: Castle Wars</h1><p>Capture castles, outsmart rival rulers and build an empire, one quick battle at a time. A strategy game for Android that plays without internet.</p><span class="soon">Coming soon to Google Play</span></div>
+<div class="army"><img src="hero-1.webp" alt="" width="264" height="348"><img src="hero-castle.webp" alt="A castle with blue roofs, guarded by two soldiers" width="380" height="380"><img src="hero-2.webp" alt="" width="264" height="348"></div>
+</div></div></header>
+<main>
+<section class="rulers" id="rulers"><div class="in"><h2>Ten rulers do not want you here</h2><p>Each one owns a land, fights in a different way and has a lot to say about your army. Beat them all to rule the world.</p><ul><li style="--c:#7d8797"><img src="portrait-tyrant.webp" alt="" width="120" height="120" loading="lazy"><b>The Iron Tyrant</b><span>Green Valleys</span></li><li style="--c:#e0a01e"><img src="portrait-midas.webp" alt="" width="120" height="120" loading="lazy"><b>King Goldric</b><span>Desert Kingdoms</span></li><li style="--c:#5fa8e8"><img src="portrait-winter.webp" alt="" width="120" height="120" loading="lazy"><b>The Ice Queen</b><span>Frozen North</span></li><li style="--c:#7a4fb0"><img src="portrait-grimwood.webp" alt="" width="120" height="120" loading="lazy"><b>Lord Grimwood</b><span>Shadow Swamp</span></li><li style="--c:#c8361f"><img src="portrait-drake.webp" alt="" width="120" height="120" loading="lazy"><b>Emperor Drake</b><span>Dragon Peaks</span></li><li style="--c:#2f6cb8"><img src="portrait-saltbeard.webp" alt="" width="120" height="120" loading="lazy"><b>Captain Saltbeard</b><span>Pirate Coast</span></li><li style="--c:#1f9a55"><img src="portrait-zaya.webp" alt="" width="120" height="120" loading="lazy"><b>Queen Zaya</b><span>Lost Jungle</span></li><li style="--c:#4c60c8"><img src="portrait-thorgar.webp" alt="" width="120" height="120" loading="lazy"><b>King Thorgar</b><span>Storm Highlands</span></li><li style="--c:#9156dc"><img src="portrait-amethra.webp" alt="" width="120" height="120" loading="lazy"><b>Queen Amethra</b><span>Crystal Caves</span></li><li style="--c:#d8930f"><img src="portrait-sun.webp" alt="" width="120" height="120" loading="lazy"><b>The Sun Emperor</b><span>Eternal City</span></li></ul></div></section>
+<section class="lands" id="lands"><div class="in"><h2>Every land has its own rules</h2><p>Drag from your castle to send your soldiers down the road. What waits on the way changes from land to land.</p><div class="shots"><figure><img src="coast.webp" alt="A battle in the Pirate Coast" width="1280" height="640" loading="lazy"><figcaption><b>Pirate Coast</b>Harbours are linked by ships that cross the water twice as fast as soldiers can march.</figcaption></figure><figure><img src="storm.webp" alt="A battle in the Storm Highlands" width="1280" height="640" loading="lazy"><figcaption><b>Storm Highlands</b>Lightning strikes the biggest armies. A circle warns you, so move your soldiers in time.</figcaption></figure><figure><img src="crystal.webp" alt="A battle in the Crystal Caves" width="1280" height="640" loading="lazy"><figcaption><b>Crystal Caves</b>Crystal towers shoot at every enemy who marches past. Take one and it fights for you.</figcaption></figure></div></div></section>
+<section class="help" id="help"><div class="in"><div><h2>Questions or a problem?</h2><p>Write to <a href="mailto:konekobyte@gmail.com">konekobyte@gmail.com</a>. Tell us your phone and what happened, and we will help.</p></div><div><h2>Privacy</h2><p>Read what the game stores and what our ad partner uses in the <a href="https://sites.google.com/view/konekobyte-empire-conquest">privacy policy</a>.</p></div></div></section>
+</main>
+<footer><div class="in">© 2026 Konekobyte. Google Play is a trademark of Google LLC.</div></footer>
+</body>
+</html>
