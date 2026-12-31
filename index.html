@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Konekobyte: Empire Conquest</title>
-<meta name="description" content="Konekobyte makes Empire Conquest: Castle Wars, a quick strategy game for Android. Capture castles, outsmart rival rulers and build an empire.">
+<title>Konekobyte: Empire Conquest and Highbeat Cricket</title>
+<meta name="description" content="Konekobyte makes Empire Conquest: Castle Wars, a quick strategy game for Android. Capture castles, outsmart rival rulers and build an empire. Also from Konekobyte: Highbeat Cricket, one-thumb cricket that plays offline.">
 <link rel="icon" href="icon.png">
 <style>
 @font-face{font-family:Lilita;src:url(lilita-one-latin-400-normal.woff2) format("woff2");font-display:swap}
@@ -44,11 +44,16 @@ section p{max-width:62ch;margin:0 0 26px}
 figure{margin:0}figure:first-child{grid-column:1/-1}
 figure img{width:100%;border-radius:14px;border:4px solid #120c26}
 figcaption{padding-top:10px;max-width:60ch}figcaption b{display:block;color:var(--gold);font-size:19px}
+.cricket{background:#06303a;color:#fff}
+.next{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-bottom:clamp(28px,4vw,48px)}
+.next h2{display:flex;align-items:center;gap:16px}.next h2 img{width:76px;border-radius:18px}
+.next p{font-size:19px;margin-bottom:22px}.next>img{width:100%;border-radius:14px}
+.cricket figure img{border-color:#021a20}
 .help{background:var(--red);color:#fff}
 .help .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .help p{margin:0}.help a{font-weight:700;text-underline-offset:4px;overflow-wrap:anywhere}
 footer{background:var(--ink);color:#fff;padding:22px 0;font-size:15px}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.say{padding-bottom:18px}.army{width:min(430px,100%);margin:auto}
+@media(max-width:760px){.next{grid-template-columns:minmax(0,1fr)}.next>img{order:-1}.hero{grid-template-columns:minmax(0,1fr);gap:0}.say{padding-bottom:18px}.army{width:min(430px,100%);margin:auto}
 .rulers ul{grid-template-columns:repeat(2,minmax(0,1fr))}.shots,.help .in{grid-template-columns:minmax(0,1fr)}nav b{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -57,7 +62,7 @@ footer{background:var(--ink);color:#fff;padding:22px 0;font-size:15px}
 <header class="sky">
 <svg viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 170 150 60l120 90L430 20l180 140L800 50l150 110 120-80 130 90v130H0Z" fill="#8a5a9e"/><path d="M0 210 180 130l170 80 190-100 220 110 200-90 240 80v80H0Z" fill="#6a478e"/><path d="M0 235Q300 165 620 225T1200 205v95H0Z" fill="#4f9a56"/><path d="M0 268Q380 215 760 258T1200 248v52H0Z" fill="#3a7a45"/></svg>
 <div class="in">
-<nav><b>Konekobyte</b><a href="#rulers">Rulers</a><a href="#lands">Lands</a><a href="#help">Help and privacy</a></nav>
+<nav><b>Konekobyte</b><a href="#rulers">Rulers</a><a href="#lands">Lands</a><a href="#cricket">Highbeat Cricket</a><a href="#help">Help and privacy</a></nav>
 <div class="hero">
 <div class="say"><h1>Empire Conquest: Castle Wars</h1><p>Capture castles, outsmart rival rulers and build an empire, one quick battle at a time. A strategy game for Android that plays without internet.</p><span class="soon">Coming soon to Google Play</span></div>
 <div class="army"><img src="hero-1.webp" alt="" width="264" height="348"><img src="hero-castle.webp" alt="A castle with blue roofs, guarded by two soldiers" width="380" height="380"><img src="hero-2.webp" alt="" width="264" height="348"></div>
@@ -65,7 +70,9 @@ footer{background:var(--ink);color:#fff;padding:22px 0;font-size:15px}
 <main>
 <section class="rulers" id="rulers"><div class="in"><h2>Ten rulers do not want you here</h2><p>Each one owns a land, fights in a different way and has a lot to say about your army. Beat them all to rule the world.</p><ul><li style="--c:#7d8797"><img src="portrait-tyrant.webp" alt="" width="120" height="120" loading="lazy"><b>The Iron Tyrant</b><span>Green Valleys</span></li><li style="--c:#e0a01e"><img src="portrait-midas.webp" alt="" width="120" height="120" loading="lazy"><b>King Goldric</b><span>Desert Kingdoms</span></li><li style="--c:#5fa8e8"><img src="portrait-winter.webp" alt="" width="120" height="120" loading="lazy"><b>The Ice Queen</b><span>Frozen North</span></li><li style="--c:#7a4fb0"><img src="portrait-grimwood.webp" alt="" width="120" height="120" loading="lazy"><b>Lord Grimwood</b><span>Shadow Swamp</span></li><li style="--c:#c8361f"><img src="portrait-drake.webp" alt="" width="120" height="120" loading="lazy"><b>Emperor Drake</b><span>Dragon Peaks</span></li><li style="--c:#2f6cb8"><img src="portrait-saltbeard.webp" alt="" width="120" height="120" loading="lazy"><b>Captain Saltbeard</b><span>Pirate Coast</span></li><li style="--c:#1f9a55"><img src="portrait-zaya.webp" alt="" width="120" height="120" loading="lazy"><b>Queen Zaya</b><span>Lost Jungle</span></li><li style="--c:#4c60c8"><img src="portrait-thorgar.webp" alt="" width="120" height="120" loading="lazy"><b>King Thorgar</b><span>Storm Highlands</span></li><li style="--c:#9156dc"><img src="portrait-amethra.webp" alt="" width="120" height="120" loading="lazy"><b>Queen Amethra</b><span>Crystal Caves</span></li><li style="--c:#d8930f"><img src="portrait-sun.webp" alt="" width="120" height="120" loading="lazy"><b>The Sun Emperor</b><span>Eternal City</span></li></ul></div></section>
 <section class="lands" id="lands"><div class="in"><h2>Every land has its own rules</h2><p>Drag from your castle to send your soldiers down the road. What waits on the way changes from land to land.</p><div class="shots"><figure><img src="coast.webp" alt="A battle in the Pirate Coast" width="1280" height="640" loading="lazy"><figcaption><b>Pirate Coast</b>Harbours are linked by ships that cross the water twice as fast as soldiers can march.</figcaption></figure><figure><img src="storm.webp" alt="A battle in the Storm Highlands" width="1280" height="640" loading="lazy"><figcaption><b>Storm Highlands</b>Lightning strikes the biggest armies. A circle warns you, so move your soldiers in time.</figcaption></figure><figure><img src="crystal.webp" alt="A battle in the Crystal Caves" width="1280" height="640" loading="lazy"><figcaption><b>Crystal Caves</b>Crystal towers shoot at every enemy who marches past. Take one and it fights for you.</figcaption></figure></div></div></section>
-<section class="help" id="help"><div class="in"><div><h2>Questions or a problem?</h2><p>Write to <a href="mailto:konekobyte@gmail.com">konekobyte@gmail.com</a>. Tell us your phone and what happened, and we will help.</p></div><div><h2>Privacy</h2><p>Read what the game stores and what our ad partner uses in the <a href="https://sites.google.com/view/konekobyte-empire-conquest">privacy policy</a>.</p></div></div></section>
+<section class="cricket" id="cricket"><div class="in"><div class="next"><div><h2><img src="highbeat-icon.webp" alt="" width="192" height="192" loading="lazy">Highbeat Cricket</h2><p>Pull back. Wait for the ball. Let go. Our cricket game for Android is played with one thumb, in quick matches that work without internet.</p><span class="soon">Coming soon to Google Play</span></div><img src="highbeat-batter.webp" alt="A batter in an orange shirt plays a shot in front of a full stadium" width="540" height="500" loading="lazy"></div>
+<div class="shots"><figure><img src="highbeat-bat.webp" alt="Batting: an aiming mark, the field map and where the ball will land" width="1280" height="712" loading="lazy"><figcaption><b>Bat with one thumb</b>See where the ball will land, choose the direction and power, then let go at the right moment.</figcaption></figure><figure><img src="highbeat-bowl.webp" alt="Bowling: choosing an inswinger for the next ball" width="1280" height="712" loading="lazy"><figcaption><b>Bowl them out</b>Pick your bowler for each over. Swing it, spin it or slip in a slower ball.</figcaption></figure><figure><img src="highbeat-home.webp" alt="The home screen with a player in the team's own purple shirt" width="1280" height="712" loading="lazy"><figcaption><b>Take your own team on tour</b>Name it, choose its colours, then face 13 rivals and win 80 chases on 8 grounds.</figcaption></figure></div></div></section>
+<section class="help" id="help"><div class="in"><div><h2>Questions or a problem?</h2><p>Write to <a href="mailto:konekobyte@gmail.com">konekobyte@gmail.com</a>. Tell us your phone and what happened, and we will help.</p></div><div><h2>Privacy</h2><p>Read what each game stores and what our ad partner uses: <a href="https://sites.google.com/view/konekobyte-empire-conquest">Empire Conquest privacy policy</a> and <a href="https://sites.google.com/view/konekobyte-highbeat-cricket">Highbeat Cricket privacy policy</a>.</p></div></div></section>
 </main>
 <footer><div class="in">© 2026 Konekobyte. Google Play is a trademark of Google LLC.</div></footer>
 </body>
